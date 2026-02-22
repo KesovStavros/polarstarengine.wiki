@@ -11,14 +11,14 @@ Every line in animation has it own structure:
 4th line - position's changes. It's in format 0;0,where 1st number - x axis change, 2nd number - y axis change. Also they're splitted by space
 5th line - loop (true or false).
 Animation file example:
-Planedown
-Plane
-plane.png plane.png plane_wheels.png plane_wheels.png plane_wheels.png
-0;0 -1;-1 -3;-2 -6;-3 -10;-4
-false/;/Planefly
-Plane
-plane_fly1.png plane_fly2.png plane_fly3.png
-0;0 0;-1 0;1
+Planedown <br/>
+Plane <br/>
+plane.png plane.png plane_wheels.png plane_wheels.png plane_wheels.png <br/>
+0;0 -1;-1 -3;-2 -6;-3 -10;-4 <br/>
+false/;/Planefly </br>
+Plane <br/>
+plane_fly1.png plane_fly2.png plane_fly3.png <br/>
+0;0 0;-1 0;1 <br/>
 
 # dialogs
 Dialogs add ability to talk with NPC in your game.
@@ -29,18 +29,18 @@ Dialog has this structure:
 2. Name of talker
 3. Phrases(they're splitted by \n iterator,or one line after id and name of talker = one phrase)
 Example of dialog file:
-Dialog1
-Author
-Oh
-Welcome to my game!/;/Dialog2
-Author 
-Oh
-You are still here?
-Okay
-I will tell you a story/;/Dialog3
-Author
-One day on past at the earth were some heroes...
-These heroes were very famous
+Dialog1 <br/>
+Author <br/>
+Oh <br/>
+Welcome to my game!/;/Dialog2 <br/>
+Author <br/>
+Oh<br/>
+You are still here?<br/>
+Okay<br/>
+I will tell you a story/;/Dialog3<br/>
+Author<br/>
+One day on past at the earth were <br/>some heroes...<br/>
+These heroes were very famous<br/>
 
 
 # End of guide
