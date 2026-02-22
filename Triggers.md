@@ -16,8 +16,8 @@ Trigger is object what will add life to your game. Triggers takes 6 required arg
     operators:
 1. = - string 1 equal string 2
 2. == - number 1 equal number 2
-3. > - number 1 is bigger than number 2
-4. < - number 1 is smaller than number 2.
+3. &gt; - number 1 is greater than number 2
+4. &lt; - number 1 is smaller than number 2.
 # Trigger types
 Triggers have 5 types:
 1. move
@@ -44,8 +44,8 @@ It takes 3 arguments:
 3. v2 - variable 2
 vtype have 3 variants of values:
 1. = - set variable 1 to variable 2
-2. + - add variable 1 to variable 2
-3. - (only for numbers) - variable 1 minus variable 2
+2. &plus; - add variable 1 to variable 2
+3. &minus; (only for numbers) - variable 1 minus variable 2
 example:
 id/:/mtex/;/type/:/trigger/;/args/:/x1?:?100?;?y1?:?100?;?x2?:?150?;?y2?:?150?;?maxactivs?:?100?;?taoid?:?player?;?trigtype?:?vchange?;?vtype?:?string?;?v1?:?var1?;?v2?:?var2
 ## sound
