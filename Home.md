@@ -36,5 +36,12 @@ Variable is an editable object type. It takes 2 arguments:
 The name of variable is id of object.
 Example:
 id/:/varex/;/type/:/var/;/args/:/vtype?:?number?;?value?:?1
-## End of first page
+## player
+Player is an object what is defining the player. It takes 3 arguments:
+1. spawn - position of the spawn
+2. scale - size of the player
+3. speed - player speed
+example:<br/>
+id/:/player/;/type/:/player/;/args/:/spawn?:?0,0?;?scale?:?100,100?;?speed?:?10.0
+# End of first page
 that's all of basics. Soon, in next pages, I will talk you about triggers, animations and dialogs
