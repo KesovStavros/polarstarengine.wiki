@@ -47,6 +47,8 @@ vtype have 3 variants of values:
 2. &plus; - add variable 1 to variable 2
 3. &minus; (only for numbers) - variable 1 minus variable 2
 example:
+4. &ast; - multiply variable 1 with variable 2
+5. / - divide variable 1 to variable 2
 id/:/mtex/;/type/:/trigger/;/args/:/x1?:?100?;?y1?:?100?;?x2?:?150?;?y2?:?150?;?maxactivs?:?100?;?taoid?:?player?;?trigtype?:?vchange?;?vtype?:?string?;?v1?:?var1?;?v2?:?var2
 ## sound
 sound trigger takes 2 arguments:
