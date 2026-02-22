@@ -20,7 +20,7 @@ Plane
 plane_fly1.png plane_fly2.png plane_fly3.png
 0;0 0;-1 0;1
 
-#dialogs
+# dialogs
 Dialogs add ability to talk with NPC in your game.
 Dialogs are written in file "*.dialogs.kdf".
 Dialogs also are splitted by iterator /;/.
@@ -43,5 +43,5 @@ One day on past at the earth were some heroes...
 These heroes were very famous
 
 
-#End of guide
+# End of guide
 That's all about the engine. Good luck!
