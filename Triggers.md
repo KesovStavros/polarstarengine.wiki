@@ -26,7 +26,7 @@ Triggers have 5 types:
 4. vchange
 5. sound
 ## move trigger 
-move trigger takes these arguments:
+move trigger is a trigger, what moves object with "pos" argument. It takes these arguments:
 1. moid - moving object id (player for player)
 2. xm - move in x axis
 3. ym - move in y axis
