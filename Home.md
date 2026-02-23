@@ -1,5 +1,7 @@
 # Information about engine
 welcome to the Polarstar engine community! This engine is developed by indie developer Mr.KecoBcTaBpo (Kesov Stavros). Also this engine has general GNU license, what allows you to modify it and use in your goals.
+To use engine you should to install pygame:<br/>
+pip install pygame
 # Object map
 the map of objects has format "*.kmf". One line in the map file is one object. Object has this format:
 id/:/obj id/;/type/:/obj type/;/args/:/arg1?:?arg1 value?;?arg2?:?arg2 value?:?[other arguments]
