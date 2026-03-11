@@ -3,6 +3,7 @@ welcome to the Polarstar engine community! This engine is developed by indie dev
 To use engine you should to install pygame:<br/>
 pip install pygame
 # Object map
+The path of first map is written on the first line of file "save.txt" at the project folder.
 the map of objects has format "*.kmf". One line in the map file is one object. Object has this format:
 id/:/obj id/;/type/:/obj type/;/args/:/arg1?:?arg1 value?;?arg2?:?arg2 value?:?[other arguments]
 here are 7 types of objects:
