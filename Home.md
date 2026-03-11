@@ -30,8 +30,9 @@ example:
 id/:/collex/;/type/:/collision/;/args/:/x1?:?10?;?y1?:?50?;?x2?:?100?;?y2?:?500
 The size of the window is 500x500 pixels
 ## Door
-door has collision arguments and one more - map.
-map argument is full name of map file(if map is in project direction, full name without path to project direction, ex. maps/scene1/map1) without file format
+door has collision arguments and two more - map and save.
+map argument is full name of map file(if map is in project direction, full name without path to project direction, ex. maps/scene1/map1) without file format.<br/>
+save argument is or True or False,if it's false,map name will be saved in save file(save.txt)
 ## Variable
 Variable is an editable object type. It takes 2 arguments:
 1. vtype - type of variable (string or number)
